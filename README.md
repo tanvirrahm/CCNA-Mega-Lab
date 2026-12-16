@@ -42,7 +42,7 @@ The project used the following devices and connections:
 - **Switches**: 4 (Cisco 2960)  
 - **End Devices**: PCs and servers  
 
-*Diagram of the network topology is included in the `/diagrams` folder.*  
+*The full topology and configuration are in the Packet Tracer file [`CCNA Mega Lab (Jeremy's IT Lab).pka`](CCNA%20Mega%20Lab%20(Jeremy's%20IT%20Lab).pka). Open it in Cisco Packet Tracer to view the diagram and device configs.*  
 
 ---
 
